@@ -1,30 +1,9 @@
 import React from "react";
 import Card from "../components/Card";
-import lexus2022 from "../assets/lexus_ls_2022.jpg";
-import porsche911 from "../assets/Porsche_911_2022.jpg";
+import autos from "../data/autos"; // <--- Importa el array
 
 
 const Catalogo = () => {
-
-    const autos = [
-    {
-      id: 1,
-      marca: "Lexus",
-      modelo: "LS", 
-      año: 2022,
-      kilometraje: 14000,
-      imagen: lexus2022
-    },
-    {
-      id: 2,
-      marca: "Porsche",
-      modelo: "911",
-      año: 2022, 
-      kilometraje: 15000,
-      imagen: porsche911
-    },
-    
-  ];
 
   return (
     <div className="w-full mx-auto mt-20 p-4 flex flex-col min-h-screen">
