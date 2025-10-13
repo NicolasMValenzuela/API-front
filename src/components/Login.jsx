@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { Link } from 'react-router-dom';
 
 const Login = () => {
   const [email, setEmail] = useState('');
@@ -45,7 +46,7 @@ const Login = () => {
         </form>
 
         <p className="mt-4 text-sm text-center text-gray-600">
-          ¿No tenés cuenta? <a href="#" className="text-blue-600 hover:underline">Registrate</a>
+          ¿No tenés cuenta? <Link to="/" className="text-blue-600 hover:underline">Registrate</Link>
         </p>
       </div>
     </div>

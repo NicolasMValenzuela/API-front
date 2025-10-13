@@ -1,6 +1,6 @@
 import React from "react";
 import Card from "../components/Card";
-import autos from "../data/autos"; // <--- Importa el array
+import autos from "../data/autos";
 
 
 const Catalogo = () => {

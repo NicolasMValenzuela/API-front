@@ -1,6 +1,6 @@
 import lexus2022 from "../assets/lexus_ls_2022.jpg";
 import porsche911 from "../assets/Porsche_911_2022.jpg";
-import corolla2021 from "../assets/corolla_2021.jpg"; // Asegúrate de tener la imagen
+import corolla2021 from "../assets/corolla_2021.jpg";
 
 const autos = [
   {
