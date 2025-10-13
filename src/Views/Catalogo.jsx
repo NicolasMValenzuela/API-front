@@ -1,17 +1,30 @@
-import React from "react";
+import React, { useState } from "react";
 import Card from "../components/Card";
 import autos from "../data/autos";
 
 
 const Catalogo = () => {
+  const [busqueda, setBusqueda] = useState("");
+
+  // Filtrado automático por marca o modelo
+  const autosFiltrados = autos.filter(
+    (auto) =>
+      auto.marca.toLowerCase().includes(busqueda.toLowerCase()) ||
+      auto.modelo.toLowerCase().includes(busqueda.toLowerCase())
+  );
 
   return (
     <div className="w-full mx-auto mt-20 p-4 flex flex-col min-h-screen">
         <h2 className="flex justify-center font-bold text-2xl">Catálogo de autos en stock</h2>
         <h3 className="flex justify-center text-md mb-6">Encuentra el auto perfecto para ti</h3>
         <div>
-            <input type="text" placeholder="Buscar..." className="mb-6 p-2 border border-gray-300 rounded w-full md:w-1/2 mx-auto" />
-        <button className="ml-4 mb-6 p-2 bg-blue-500 text-white rounded hover:bg-blue-600 transition-colors  mx-auto">Buscar</button>
+            <input
+            type="text"
+            placeholder="Buscar por marca o modelo..."
+            className="mb-6 p-2 border border-gray-300 rounded w-full md:w-1/2 mx-auto"
+            value={busqueda}
+            onChange={(e) => setBusqueda(e.target.value)}
+            />
         </div>
         
         <section className="flex flex-col md:flex-row justify-between items-center bg-gray-100 p-6 rounded-lg shadow-md w-full">
@@ -52,7 +65,7 @@ const Catalogo = () => {
                 </button>
             </div>
         <div className="mt-6 grid grid-cols-1 lg:grid-cols-4 gap-6">
-            {autos.map((auto) => (
+            {autosFiltrados.map((auto) => (
                 <Card key={auto.id} auto={auto} />
             ))}
         </div>
