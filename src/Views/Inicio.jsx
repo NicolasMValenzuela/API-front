@@ -1,4 +1,5 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
 import autos from '../data/autos'; // <--- Importa el array
 
 const Inicio = () => {
@@ -21,15 +22,18 @@ const Inicio = () => {
       <div className="p-10">
         <h2 className="text-2xl font-bold mb-6">Autos Destacados</h2>
         <div className="grid md:grid-cols-3 gap-6">
-          {featuredCars.map((car, index) => (
+          {featuredCars.map((car) => (
             <div key={car.id} className="bg-white border border-gray-200 rounded-lg overflow-hidden shadow hover:shadow-lg transition">
               <img src={car.imagen} alt={`${car.marca} ${car.modelo}`} className="w-full h-56 object-cover" />
               <div className="p-4">
                 <h3 className="text-xl font-semibold">{car.marca} {car.modelo} {car.año}</h3>
                 <p className="text-gray-500 mb-4">KM: {car.kilometraje.toLocaleString()}</p>
-                <button className="bg-blue-600 text-white font-bold py-2 px-4 rounded hover:bg-blue-700 transition">
+                <Link
+                  to={`/catalogo/${car.id}`}
+                  className="inline-block bg-blue-600 text-white font-bold py-2 px-4 rounded hover:bg-blue-700 transition"
+                >
                   Ver Más
-                </button>
+                </Link>
               </div>
             </div>
           ))}

@@ -1,0 +1,19 @@
+import { useParams } from "react-router-dom";
+import autos from "../data/autos";
+
+export default function AutoDetalle() {
+  const { id } = useParams();
+  const auto = autos.find((a) => a.id === Number(id));
+
+  if (!auto) return <div className="p-8">Auto no encontrado</div>;
+
+  return (
+    <div className="max-w-2xl mx-auto mt-20 bg-white p-8 rounded shadow">
+      <img src={auto.imagen} alt={`${auto.marca} ${auto.modelo}`} className="w-full h-64 object-cover rounded mb-4" />
+      <h2 className="text-2xl font-bold mb-2">{auto.marca} {auto.modelo} {auto.año}</h2>
+      <p className="mb-2 text-gray-700">Kilometraje: {auto.kilometraje.toLocaleString()} km</p>
+      <p className="mb-4 text-gray-600">{auto.descripcion}</p>
+      {/* Puedes agregar más detalles o botones aquí */}
+    </div>
+  );
+}

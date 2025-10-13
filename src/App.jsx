@@ -6,6 +6,9 @@ import Login from "./components/Login";
 import Contacto from "./Views/Contacto";
 import Inicio from './Views/Inicio';
 import AboutUs from './Views/AboutUs';
+import Registrarse from "./Views/Registrarse";
+import AutoDetalle from "./Views/AutoDetalle";
+
 
 function App() {
   return (
@@ -18,6 +21,8 @@ function App() {
         <Route path="/contacto" element={<Contacto />} />
         <Route path="/Inicio" element={<Inicio />} />
         <Route path="/Nosotros" element={<AboutUs />} />
+        <Route path="/registrarse" element={<Registrarse />} />
+        <Route path="/catalogo/:id" element={<AutoDetalle />} />
 
       </Routes>
     </>
