@@ -6,7 +6,7 @@ const Inicio = () => {
   const featuredCars = autos.slice(0, 3);
 
   return (
-    <div className="bg-white text-gray-900 min-h-screen pt-20">
+    <div className="bg-white text-gray-900 min-h-screen pt-24">
       {/* Banner principal centrado */}
       <div className="flex flex-col justify-center items-center h-[350px] bg-white">
         <h1 className="text-4xl md:text-5xl font-bold mb-4 text-gray-900 text-center drop-shadow">

@@ -99,21 +99,21 @@ const AboutUs = () => {
               <div className="bg-gray-200 w-32 h-32 rounded-full mx-auto mb-4 flex items-center justify-center">
                 <span className="text-gray-500">Foto</span>
               </div>
-              <h3 className="text-xl font-semibold text-gray-800 mb-1">Ana García</h3>
-              <p className="text-blue-600 mb-2">Directora General</p>
+              <h3 className="text-xl font-semibold text-gray-800 mb-1">Juani</h3>
+              <p className="text-blue-600 mb-2">Director General</p>
               <p className="text-gray-600 text-sm">
                 Con más de 15 años de experiencia en la industria automotriz, 
-                Ana lidera nuestro equipo con pasión y visión estratégica.
+                Juani lidera nuestro equipo con pasión y visión estratégica.
               </p>
             </div>
             <div className="text-center">
               <div className="bg-gray-200 w-32 h-32 rounded-full mx-auto mb-4 flex items-center justify-center">
                 <span className="text-gray-500">Foto</span>
               </div>
-              <h3 className="text-xl font-semibold text-gray-800 mb-1">Carlos Rodríguez</h3>
+              <h3 className="text-xl font-semibold text-gray-800 mb-1">Bautista </h3>
               <p className="text-blue-600 mb-2">Gerente de Ventas</p>
               <p className="text-gray-600 text-sm">
-                Carlos es experto en identificar el vehículo perfecto para cada cliente, 
+                Bautista es experto en identificar el vehículo perfecto para cada cliente, 
                 con un enfoque personalizado y profesional.
               </p>
             </div>
@@ -121,10 +121,10 @@ const AboutUs = () => {
               <div className="bg-gray-200 w-32 h-32 rounded-full mx-auto mb-4 flex items-center justify-center">
                 <span className="text-gray-500">Foto</span>
               </div>
-              <h3 className="text-xl font-semibold text-gray-800 mb-1">María López</h3>
+              <h3 className="text-xl font-semibold text-gray-800 mb-1">Francisco Reyna</h3>
               <p className="text-blue-600 mb-2">Especialista en Financiamiento</p>
               <p className="text-gray-600 text-sm">
-                María ayuda a nuestros clientes a encontrar las mejores opciones 
+                Francisco ayuda a nuestros clientes a encontrar las mejores opciones 
                 de financiamiento para hacer realidad sus sueños automotrices.
               </p>
             </div>
@@ -143,7 +143,7 @@ const AboutUs = () => {
               Ver Catálogo
             </button>
             <button className="border-2 border-white text-white px-8 py-3 rounded-lg font-semibold hover:bg-white hover:text-blue-600 transition-colors">
-              Contactarnos
+              Contactanos
             </button>
           </div>
         </div>
