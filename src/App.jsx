@@ -8,11 +8,12 @@ import Inicio from './Views/Inicio';
 import AboutUs from './Views/AboutUs';
 import Registrarse from "./Views/Registrarse";
 import AutoDetalle from "./Views/AutoDetalle";
-
+import Carrito from "./Views/Carrito";
+import { CarritoProvider } from "./context/CarritoContext";
 
 function App() {
   return (
-    <>
+    <CarritoProvider>
       <Navbar />
       <Routes>
         <Route path="/" element={<Inicio />} />
@@ -23,9 +24,9 @@ function App() {
         <Route path="/Nosotros" element={<AboutUs />} />
         <Route path="/registrarse" element={<Registrarse />} />
         <Route path="/catalogo/:id" element={<AutoDetalle />} />
-
+        <Route path="/carrito" element={<Carrito />} />
       </Routes>
-    </>
+    </CarritoProvider>
   );
 }
 
